@@ -807,7 +807,7 @@ Return the number of characters in the string "Neovim is great".
 ```
 
 ```expected
-597
+15
 ```
 
 ---
@@ -823,7 +823,7 @@ Convert the string "255" from base 16 (hexadecimal) to a number.
 ```
 
 ```expected
-4294967295
+597
 ```
 
 ---
