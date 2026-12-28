@@ -733,7 +733,7 @@ boolean
 
 Calculate `(15 + 5) * 3 / 4` using floor division for the final step.
 
-> Tip: use `//` for floor division.
+> Tip: use `math.floor()` for floor division.
 
 ```lua
 -- your code here
@@ -807,7 +807,7 @@ Return the number of characters in the string "Neovim is great".
 ```
 
 ```expected
-15
+597
 ```
 
 ---
