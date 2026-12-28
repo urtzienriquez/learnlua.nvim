@@ -733,7 +733,7 @@ boolean
 
 Calculate `(15 + 5) * 3 / 4` using floor division for the final step.
 
-> Tip: use `//` for floor division.
+> Tip: use `math.floor()` for floor division.
 
 ```lua
 -- your code here
@@ -823,7 +823,7 @@ Convert the string "255" from base 16 (hexadecimal) to a number.
 ```
 
 ```expected
-4294967295
+597
 ```
 
 ---
